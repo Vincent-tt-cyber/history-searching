@@ -1,0 +1,50 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: #e5e5e5;
+  padding: 50px;
+}
+
+.parent {
+  text-align: center;
+}
+
+.parent input {
+  max-width: 500px;
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+.table {
+  max-width: 700px;
+  width: 100%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  border: 2px solid rgb(200, 200, 200);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+}
+
+.thead {
+  background-color: #02b12b;
+  color: #fff;
+  text-align: center;
+}
+
+.thead th {
+  padding: 10px;
+}
+
+.tbody {
+  text-align: center;
+}
+
+.not-found {
+  text-align: center;
+  margin: 20px 0;
+  color: red;
+}
